@@ -1,4 +1,4 @@
-![Faceless Voice engineering case study](assets/banner.svg)
+![Faceless Voice engineering case study](assets/faceless-banner.svg)
 
 # Faceless Voice | Local-first video production
 
